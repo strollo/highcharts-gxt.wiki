@@ -80,7 +80,7 @@ so that it appears like:
 STEP 5 - CONFIGURATION
 -------------------------------------------------------------------------------
 
-1. Inside the HCGXTTest.html of project war directory put this block of code in between <head> part
+1. Inside the HCGXTTest.html of project war directory put this block of code in between &lt;head&gt; part
 
 <pre>
 	<!-- For HighCharts support -->
