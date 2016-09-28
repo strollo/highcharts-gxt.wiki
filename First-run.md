@@ -108,5 +108,5 @@ STEP 5 - CONFIGURATION
 
 	<!-- This is for the example to replace this DIV with the viewport -->
 	<div id="MyUniqueDIV"></div>
-  </body>
+</body>
 ```
