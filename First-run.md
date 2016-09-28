@@ -80,7 +80,7 @@ so that it appears like:
 STEP 5 - CONFIGURATION
 -------------------------------------------------------------------------------
 
-<pre><code>
+<pre>
     <!-- For HighCharts support -->
 	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
 	
@@ -94,4 +94,4 @@ STEP 5 - CONFIGURATION
 	<!-- The highcharts-gxt adapter -->
 	<script type="text/javascript" src="hcgxttest/highcharts/js/gxt-adapter.js"></script>
 
-</code></pre>
+</pre>
