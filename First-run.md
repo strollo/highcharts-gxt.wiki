@@ -79,6 +79,7 @@ so that it appears like:
 
 STEP 5 - CONFIGURATION
 -------------------------------------------------------------------------------
+
 1. Inside the HCGXTTest.html of project war directory put this block of code in between &lt;head&gt; part
 
 ```html
@@ -110,3 +111,80 @@ STEP 5 - CONFIGURATION
 	<div id="MyUniqueDIV"></div>
 </body>
 ```
+
+STEP 6 - EDIT GENERATED SAMPLE CODE
+-------------------------------------------------------------------------------
+
+Put this code in the HCGXTTest.java file
+
+```java
+package org.samples.hcgxt.client;
+
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Vector;
+
+import org.gxt.adapters.highcharts.codegen.sections.options.OptionPath;
+import org.gxt.adapters.highcharts.widgets.HighChart;
+import org.gxt.adapters.highcharts.widgets.HighChart.ChartCategory;
+import org.gxt.adapters.highcharts.widgets.ext.ChartFrame;
+
+import com.google.gwt.core.client.EntryPoint;
+import com.google.gwt.user.client.ui.RootPanel;
+import com.sencha.gxt.widget.core.client.container.Viewport;
+
+/**
+ * Entry point classes define <code>onModuleLoad()</code>.
+ */
+public class HCGXTTest implements EntryPoint {
+	public static final String CONTAINER_DIV = "MyUniqueDIV";
+
+	private HighChart initHighChart() {
+		final HighChart hc = new HighChart(ChartCategory.HIGHCHARTS, "test");
+		List<Map<String, Object>> series = new Vector<Map<String, Object>>();
+
+		Map<String, Object> series1 = new HashMap<String, Object>();
+		series1.put("type", "area");
+		series1.put("data", new int[] { 4, 5, 2, 10 });
+
+		Map<String, Object> series2 = new HashMap<String, Object>();
+		series2.put("type", "line");
+		series2.put("data", new int[] { 14, 53, 0, 7 });
+
+		series.add(series1);
+		series.add(series2);
+
+		try {
+			hc.setOption(new OptionPath("/series"), series);
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+		
+		// This part of code is to test RADAR (polar) chart
+		try {
+			hc.setOption(new OptionPath("/chart/polar"), true);
+			hc.setOption(new OptionPath("/chart/type"), "line");
+		} catch (Exception e) {
+			e.printStackTrace();
+		}
+
+		try {
+			hc.setOption(new OptionPath("/credits/text"), "Sample of HighChart-GXT");
+			hc.setOption(new OptionPath("/credits/href"), "http://sourceforge.net/projects/highcharts-gxt/");
+		} catch (Exception e) {
+		}
+		return hc;
+	}
+
+	public void onModuleLoad() {
+		/*** UNCOMMENT THIS TO USE BUILT-IN PLUGINS TOOLBAR ***/ 
+		Viewport vp = new Viewport();		
+		HighChart hc = initHighChart();		
+		ChartFrame cf = new ChartFrame(hc);
+		vp.add(cf);
+		RootPanel.get(CONTAINER_DIV).add(vp);		
+	}
+}
+```
+
