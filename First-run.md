@@ -79,13 +79,12 @@ so that it appears like:
 
 STEP 5 - CONFIGURATION
 -------------------------------------------------------------------------------
-
 1. Inside the HCGXTTest.html of project war directory put this block of code in between &lt;head&gt; part
 
-<code>
+```html
 <!-- For HighCharts support -->
 <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
-	
+
 <!-- Core library for Highcharts -->
 <script type="text/javascript" src="hcgxttest/highcharts/js/highcharts.js"></script>
 <!-- FOR Highcharts 3D -->
@@ -95,4 +94,4 @@ STEP 5 - CONFIGURATION
 
 <!-- The highcharts-gxt adapter -->
 <script type="text/javascript" src="hcgxttest/highcharts/js/gxt-adapter.js"></script>
-</code>
+```
