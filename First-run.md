@@ -1,22 +1,23 @@
 
--------------------------------------------------------------------------------
+
 STEP 1 - CREATE GWT PROJECT
 -------------------------------------------------------------------------------
+
 From Menu: 
-	New->Project->Web Application Project
+<code>New->Project->Web Application Project</code>
+
 Project Name:
-	HCGXTTest
-Package:
-	org.samples.hcgxt
-Check that the following flag is ENABLED:
-	"Generate project sample code"
+<code>HCGXTTest</code>
+
+Package: <code>org.samples.hcgxt</code>
+
+Check that the following flag is *ENABLED*: <code>"Generate project sample code"</code>
 	
--------------------------------------------------------------------------------
 STEP 2 - PROJECT STRUCTURE
 -------------------------------------------------------------------------------
 
 The project structure (on the filesystem) will be of this form.
-
+<pre>
 HCGXTTest
 |- src
 	|- org.samples.hcgxt
@@ -32,26 +33,29 @@ HCGXTTest
 	|- hcgxttest/ 			(will appear after first deploy)
 	|- HCGXTTest.css
 	|- HCGXTTest.html
+</pre>
 
--------------------------------------------------------------------------------
 STEP 3 - DOWNLOAD REQUIRED FILES
 -------------------------------------------------------------------------------	
-A) 	Download the gxt version according to your licence.
-	For GPL version refer to this link:
-		https://www.sencha.com/legal/gpl/
-B)	Download the Highcharts packet from:
-		http://www.highcharts.com/download
-C)	Download the latest version of highcharts-gxt adapter from github repository
-		https://github.com/strollo/highcharts-gxt-bin
-	Versioning Notation:
-		The branches are numbered accoding to the major release of 
+
+1. Download the *Sencha Ext-GWT (GXT)* version according to your licence.
+(For GPL version refer to this link: https://www.sencha.com/legal/gpl/)
+
+1. Download the *Highcharts-JS* packet from:
+http://www.highcharts.com/download
+
+1.	Download the latest version of *highcharts-gxt* adapter from github repository
+https://github.com/strollo/highcharts-gxt-bin
+
+> highcharts-gxt versioning notation:
+* The branches are numbered accoding to the major release of 
 			gxt.highcharts.highcharts-gxt
 		so the version 4.4.1 for example corresponds to:
-			gxt 			4.x
-			highcharts		4.x
-			highcharts-gxt	1 (incremental on the majors)
-		
--------------------------------------------------------------------------------
+			gxt 			-> 4.x
+			highcharts		-> 4.x
+			highcharts-gxt	-> 1 (incremental on the majors)
+
+
 STEP 4 - PUT DOWNLOADED FILES IN THE PROJECT
 -------------------------------------------------------------------------------	
 Inside the path:
