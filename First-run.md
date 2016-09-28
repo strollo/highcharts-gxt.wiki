@@ -83,16 +83,16 @@ STEP 5 - CONFIGURATION
 1. Inside the HCGXTTest.html of project war directory put this block of code in between &lt;head&gt; part
 
 <pre>
-	<!-- For HighCharts support -->
-	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
+<!-- For HighCharts support -->
+<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
 	
-	<!-- Core library for Highcharts -->
-	<script type="text/javascript" src="hcgxttest/highcharts/js/highcharts.js"></script>
-	<!-- FOR Highcharts 3D -->
-	<script type="text/javascript" src="hcgxttest/highcharts/js/highcharts-3d.js"></script>
-	<!-- FOR Highcharts extras (radar...) -->
-	<script type="text/javascript" src="hcgxttest/highcharts/js/highcharts-more.js"></script>
-	
-	<!-- The highcharts-gxt adapter -->
-	<script type="text/javascript" src="hcgxttest/highcharts/js/gxt-adapter.js"></script>
+<!-- Core library for Highcharts -->
+<script type="text/javascript" src="hcgxttest/highcharts/js/highcharts.js"></script>
+<!-- FOR Highcharts 3D -->
+<script type="text/javascript" src="hcgxttest/highcharts/js/highcharts-3d.js"></script>
+<!-- FOR Highcharts extras (radar...) -->
+<script type="text/javascript" src="hcgxttest/highcharts/js/highcharts-more.js"></script>
+
+<!-- The highcharts-gxt adapter -->
+<script type="text/javascript" src="hcgxttest/highcharts/js/gxt-adapter.js"></script>
 </pre>
