@@ -97,17 +97,16 @@ STEP 5 - CONFIGURATION
 ```
 
 ```html
-  <body>
-
-    <!-- RECOMMENDED if your web app will not function without JavaScript enabled -->
-    <noscript>
-      <div style="width: 22em; position: absolute; left: 50%; margin-left: -11em; color: red; background-color: white; border: 1px solid red; padding: 4px; font-family: sans-serif">
-        Your web browser must have JavaScript enabled
-        in order for this application to display correctly.
-      </div>
-    </noscript>
+<body>
+	<!-- RECOMMENDED if your web app will not function without JavaScript enabled -->
+	<noscript>
+	<div style="width: 22em; position: absolute; left: 50%; margin-left: -11em; color: red; background-color: white; border: 1px solid red; padding: 4px; font-family: sans-serif">
+		Your web browser must have JavaScript enabled
+		in order for this application to display correctly.
+	</div>
+	</noscript>
 
 	<!-- This is for the example to replace this DIV with the viewport -->
-    <div id="MyUniqueDIV"></div>
+	<div id="MyUniqueDIV"></div>
   </body>
 ```
