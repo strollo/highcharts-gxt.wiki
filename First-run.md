@@ -80,7 +80,7 @@ so that it appears like:
 STEP 5 - CONFIGURATION
 -------------------------------------------------------------------------------
 
-<pre><code class="XML">
+<pre><code>
     <!-- For HighCharts support -->
 	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
 	
