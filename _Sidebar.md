@@ -1,1 +1,1 @@
-> [[First run]]
+> [[First run]] (Installation guidelines and sample code)
