@@ -35,6 +35,10 @@ Simple: <em>"because Ext-GWT chart layer is based upon <a href="http://teethgr
 <h2>Converging into HighCharts-GXT</h2>
 Now these two worlds converge in HighCharts-GXT.
 
+<h1>Your first run?</h1>
+
+Give a look at [[First run]] for detailed info on how to install and setup a sample project.
+
 <img title="HighCharts-JS inside Ext-GWT widgets" src="http://highcharts-gxt.sourceforge.net/images/scr_cf.png" alt="" width="617" height="406" />
 <h4>Where can you find me?</h4>
 You can get the latest releases from SourceForge Official <a href="http://sourceforge.net/projects/highcharts-gxt" target="_blank">Project Page</a>.
