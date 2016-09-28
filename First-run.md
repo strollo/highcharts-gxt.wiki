@@ -65,6 +65,7 @@ create a directory highcharts/js and here inside put:
 	- gxt-adapter.js taken from the highcharts-gxt distribution
 so that it appears like:
 
+<pre>
 |- war
 	|- hcgxttest 
 		|- js
@@ -73,4 +74,4 @@ so that it appears like:
 			|- themes/
 			|- gxt-adapter.js
 			|- highcharts.js
-
+</pre>
