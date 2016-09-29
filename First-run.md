@@ -118,11 +118,12 @@ STEP 6 - EDIT GENERATED SAMPLE CODE
 Put this code in the HCGXTTest.java file
 
 ```java
-package org.samples.hcgxt.client;
+package highchartstest.client;
 
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Random;
 import java.util.Vector;
 
 import org.gxt.adapters.highcharts.codegen.sections.options.OptionPath;
@@ -137,23 +138,27 @@ import com.sencha.gxt.widget.core.client.container.Viewport;
 /**
  * Entry point classes define <code>onModuleLoad()</code>.
  */
-public class HCGXTTest implements EntryPoint {
+public class Highchartstest implements EntryPoint {
 	public static final String CONTAINER_DIV = "MyUniqueDIV";
+	public static final boolean useChartFrame = true;		// - IF YOU WANT A CHARTFRAME WITH SETTINGS MENU -
+	public static final int numSeries = 4;					// - HOW MANY LINES YOU WANT -
+	public static final int seriesLenght = 50;				// - HOW DOTS PER LINE YOU WANT -
 
 	private HighChart initHighChart() {
 		final HighChart hc = new HighChart(ChartCategory.HIGHCHARTS, "test");
 		List<Map<String, Object>> series = new Vector<Map<String, Object>>();
 
-		Map<String, Object> series1 = new HashMap<String, Object>();
-		series1.put("type", "area");
-		series1.put("data", new int[] { 4, 5, 2, 10 });
-
-		Map<String, Object> series2 = new HashMap<String, Object>();
-		series2.put("type", "line");
-		series2.put("data", new int[] { 14, 53, 0, 7 });
-
-		series.add(series1);
-		series.add(series2);
+		Random ngen = new Random();
+		
+		for (int s = 0; s < numSeries; s++) {		
+			Map<String, Object> seriesData = new HashMap<String, Object>();
+			int[] elems = new int[seriesLenght];
+			for (int i = 0 ; i < seriesLenght ; i++) {
+				elems[i] = ngen.nextInt() % 1000;
+			}
+			seriesData.put("data", elems);
+			series.add(seriesData);
+		}
 
 		try {
 			hc.setOption(new OptionPath("/series"), series);
@@ -161,9 +166,8 @@ public class HCGXTTest implements EntryPoint {
 			e.printStackTrace();
 		}
 		
-		// This part of code is to test RADAR (polar) chart
 		try {
-			hc.setOption(new OptionPath("/chart/polar"), true);
+			// hc.setOption(new OptionPath("/chart/polar"), true);
 			hc.setOption(new OptionPath("/chart/type"), "line");
 		} catch (Exception e) {
 			e.printStackTrace();
@@ -178,12 +182,20 @@ public class HCGXTTest implements EntryPoint {
 	}
 
 	public void onModuleLoad() {
-		/*** UNCOMMENT THIS TO USE BUILT-IN PLUGINS TOOLBAR ***/ 
-		Viewport vp = new Viewport();		
-		HighChart hc = initHighChart();		
-		ChartFrame cf = new ChartFrame(hc);
-		vp.add(cf);
-		RootPanel.get(CONTAINER_DIV).add(vp);		
+		if (useChartFrame) {
+			/*** WITH CHART FRAME ***/
+			Viewport vp = new Viewport();		
+			HighChart hc = initHighChart();		
+			ChartFrame cf = new ChartFrame(hc);
+			vp.add(cf);
+			RootPanel.get(CONTAINER_DIV).add(vp);
+		} else {		
+			/*** THE PLAIN CHART ***/
+			Viewport vp = new Viewport();		
+			HighChart hc = initHighChart();		
+			vp.add(hc);
+			RootPanel.get(CONTAINER_DIV).add(vp);
+		}
 	}
 }
 ```
