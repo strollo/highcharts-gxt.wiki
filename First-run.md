@@ -182,17 +182,17 @@ public class Highchartstest implements EntryPoint {
 	}
 
 	public void onModuleLoad() {
+		Viewport vp = new Viewport();		
+		HighChart hc = initHighChart();
+		hc.setTitle("My First Chart Sample");
+		
 		if (useChartFrame) {
-			/*** WITH CHART FRAME ***/
-			Viewport vp = new Viewport();		
-			HighChart hc = initHighChart();		
+			/*** WITH CHART FRAME ***/	
 			ChartFrame cf = new ChartFrame(hc);
 			vp.add(cf);
 			RootPanel.get(CONTAINER_DIV).add(vp);
 		} else {		
 			/*** THE PLAIN CHART ***/
-			Viewport vp = new Viewport();		
-			HighChart hc = initHighChart();		
 			vp.add(hc);
 			RootPanel.get(CONTAINER_DIV).add(vp);
 		}
